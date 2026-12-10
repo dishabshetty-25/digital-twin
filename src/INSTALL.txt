@@ -1,0 +1,10 @@
+VULCAN RACING - INTERACTIVE 3D PREVIEW
+
+1. Copy App.jsx and styles.css into your project's src folder, replacing the existing files.
+2. Copy Car3D.jsx into the same src folder.
+3. Open PowerShell in the project folder (the folder containing package.json).
+4. Run: npm install three
+5. Run: npm run dev
+6. Open the localhost URL shown by Vite.
+
+This is a procedural formula-style 3D preview, not your team's final CAD model. It animates front steering, wheel rotation, brake lights, headlights and indicators using the current demo telemetry and on-screen light toggles. Real vehicle tracking requires sensor/controller data and a communication interface. Replace the procedural model with the approved CAD export when available.
